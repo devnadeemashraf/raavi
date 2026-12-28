@@ -1,0 +1,7 @@
+/* Script text: Urdu in Nastaliq, which needs taller lines; other scripts in the app font. */
+.script {
+  font-family: 'Noto Nastaliq Urdu', var(--mantine-font-family);
+  line-height: 2.2;
+  text-align: start;
+  unicode-bidi: plaintext;
+}

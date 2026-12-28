@@ -1,0 +1,110 @@
+An example episode sheet. Only SPOKEN_TEXT_URDU (or SPOKEN_TEXT) is spoken. Fields the app does
+not know, such as VISUAL, are ignored, so notes for the video editor can stay in the sheet.
+
+EPISODE_TITLE: The Moonlight Seller
+
+======================================================================
+VOICE
+======================================================================
+
+--- CHUNK_01 ---
+SPOKEN_TEXT_URDU: پرانے لاہور میں ایک آدمی تھا، جو بوتلوں میں چاندنی بیچتا تھا۔
+ROMAN_READING_COPY_DO_NOT_SPEAK: Purane Lahore mein ek aadmi tha, jo botalon mein chaandni bechta tha.
+VOCAL_PERSONA_AND_EMOTION: Warm, inviting storyteller.
+TTS_SPEED_AND_SETTINGS: Speed 1.0x.
+SILENCE_AFTER_CHUNK: 0.4s
+
+--- CHUNK_02 ---
+SPOKEN_TEXT_URDU: یہ خبر محلے کی سب سے بزرگ استانی تک پہنچی، جن کی سب عزت کرتے تھے۔
+VOCAL_PERSONA_AND_EMOTION: Respectful and dignified.
+TTS_SPEED_AND_SETTINGS: Speed 0.95x.
+SILENCE_AFTER_CHUNK: 0.4s
+
+--- CHUNK_03 ---
+SPOKEN_TEXT_URDU: اگلی شام پوری گلی بھر گئی! بچے دیواروں پر چڑھ گئے، اور لوگ چھتوں سے جھانکنے لگے۔
+VOCAL_PERSONA_AND_EMOTION: Lively and vivid.
+TTS_SPEED_AND_SETTINGS: Speed 1.05x.
+SILENCE_AFTER_CHUNK: 0.3s
+
+--- CHUNK_04 ---
+SPOKEN_TEXT_URDU: بیچنے والا مسکرایا، یہ چاندنی تو صرف عقلمندوں کو نظر آتی ہے۔
+VOCAL_PERSONA_AND_EMOTION: Smug and mocking.
+TTS_SPEED_AND_SETTINGS: Speed 1.0x.
+SILENCE_AFTER_CHUNK: 0.4s
+
+--- CHUNK_05 ---
+SPOKEN_TEXT_URDU: استانی نے ایک بوتل اٹھائی، اور آہستہ آہستہ اس کا ڈھکن کھولا۔
+VOCAL_PERSONA_AND_EMOTION: Suspense, slowly building.
+TTS_SPEED_AND_SETTINGS: Speed 0.92x.
+SILENCE_AFTER_CHUNK: 0.9s dead silence
+
+--- CHUNK_06 ---
+SPOKEN_TEXT_URDU: کچھ بھی نہیں ہوا۔ بوتل خالی تھی۔
+VOCAL_PERSONA_AND_EMOTION: Deadpan, matter-of-fact.
+TTS_SPEED_AND_SETTINGS: Speed 1.0x.
+SILENCE_AFTER_CHUNK: 0.5s
+
+--- CHUNK_07 ---
+SPOKEN_TEXT_URDU: وہ چیخا، آپ نے میری ساری چاندنی اڑا دی!
+VOCAL_PERSONA_AND_EMOTION: Outburst of disbelief.
+TTS_SPEED_AND_SETTINGS: Speed 1.05x.
+SILENCE_AFTER_CHUNK: 0.6s
+
+--- CHUNK_08 ---
+SPOKEN_TEXT_URDU: استانی نے آسمان کی طرف دیکھا اور کہا، بیٹا، چاندنی تو سب کی ہے۔
+VOCAL_PERSONA_AND_EMOTION: Hushed and gentle.
+TTS_SPEED_AND_SETTINGS: Speed 0.93x.
+SILENCE_AFTER_CHUNK: 0.8s
+
+======================================================================
+SOUND
+======================================================================
+
+--- BEAT 01 (0:00-0:05) ---
+CHUNK_REF: CHUNK_01
+VISUAL: An old city street at night, slow push-in.
+BASE_BED_AUDIO: Vocal-only hum at -25 dB.
+TRANSITION_SFX: Soft air swoosh (-17 dB).
+ACTION_FOLEY: Night crickets (-18 dB).
+
+--- BEAT 02 (0:05-0:10) ---
+CHUNK_REF: CHUNK_02
+BASE_BED_AUDIO: Vocal-only hum at -25 dB.
+TRANSITION_SFX: Paper slide (-18 dB).
+ACTION_FOLEY: None.
+
+--- BEAT 03 (0:10-0:15) ---
+CHUNK_REF: CHUNK_03
+BASE_BED_AUDIO: Vocal-only hum at -25 dB.
+TRANSITION_SFX: None.
+ACTION_FOLEY: Crowd murmur (-16 dB) plus children laughing (-18 dB), followed by footsteps running (-17 dB).
+
+--- BEAT 04 (0:15-0:19) ---
+CHUNK_REF: CHUNK_04
+BASE_BED_AUDIO: Vocal-only hum at -26 dB.
+TRANSITION_SFX: None.
+ACTION_FOLEY: Glass bottles clinking (-16 dB).
+
+--- BEAT 05 (0:19-0:24) ---
+CHUNK_REF: CHUNK_05
+BASE_BED_AUDIO: Vocal-only hum at -26 dB, muted for the final 0.5s.
+TRANSITION_SFX: None.
+ACTION_FOLEY: Bottle cork pop (-14 dB).
+
+--- BEAT 06 (0:24-0:27) ---
+CHUNK_REF: CHUNK_06
+BASE_BED_AUDIO: Silence for the first 1.5s, then vocal-only hum at -26 dB.
+TRANSITION_SFX: None.
+ACTION_FOLEY: None.
+
+--- BEAT 07 (0:27-0:30) ---
+CHUNK_REF: CHUNK_07
+BASE_BED_AUDIO: Vocal-only hum at -25 dB.
+TRANSITION_SFX: Fast whoosh (-16 dB).
+ACTION_FOLEY: Crowd gasp (-15 dB).
+
+--- BEAT 08 (0:30-0:36) ---
+CHUNK_REF: CHUNK_08
+BASE_BED_AUDIO: Vocal-only hum fades from -24 dB to 0% over the final 1.2s.
+TRANSITION_SFX: None.
+ACTION_FOLEY: Gentle night breeze (-17 dB).

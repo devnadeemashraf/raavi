@@ -1,0 +1,26 @@
+name: Bug report
+description: Something does not work or sounds wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened, and what did you expect?
+      description: For a wrong pronunciation, add the exact text. Do not upload somebody's voice without permission.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can it be repeated?
+    validations:
+      required: true
+  - type: input
+    id: computer
+    attributes:
+      label: Windows version and graphics card
+  - type: textarea
+    id: log
+    attributes:
+      label: Text from the start.bat window
+      render: text
