@@ -1,27 +1,52 @@
+<div align="center">
+
+<a href="https://devnadeemashraf.github.io/raavi/"><img src="docs/social.png" alt="An Urdu sentence, half scattered into letters and half joined, above the words: Machines spell it out. You tell the story." width="720"></a>
+
 # Raavi
 
-Turns a script into a finished narration in your own cloned voice, on your own computer. Built for
-Urdu, Hindi, and the English words mixed into them.
+**Turns a script into a finished narration in your own cloned voice, on your own computer.**<br>
+Built for Urdu, Hindi, and the English words mixed into them.
 
-*Raavi* (راوی) is Urdu for *narrator*. **[Hear it](https://devnadeemashraf.github.io/raavi/)** before you install it.
+[![Check](https://github.com/devnadeemashraf/raavi/actions/workflows/check.yml/badge.svg)](https://github.com/devnadeemashraf/raavi/actions/workflows/check.yml)
+[![Code: MIT](https://img.shields.io/badge/code-MIT-1d1b38)](LICENSE)
+[![Voice model: non-commercial](https://img.shields.io/badge/voice_model-non--commercial-c22f2f)](#licences)
+![Windows 10 and 11](https://img.shields.io/badge/Windows-10_%7C_11-1d1b38)
+
+[**Hear it**](https://devnadeemashraf.github.io/raavi/) · [Get started](#get-started) · [Write a script](#writing-a-script) · [How it works](#how-it-works) · [Contribute](CONTRIBUTING.md)
+
+</div>
+
+*Raavi* (راوی) is Urdu for *narrator*. Give it a script and it records every line in your voice, checks
+each recording, adds sound effects and a vocal background, and hands you the mixed episode.
 
 ![An episode in Raavi: every line can be played, changed and recorded again](docs/screenshot.jpg)
 
+## Features
+
 - **Clones a voice from one sentence.** You read a line in the app, in up to eight moods, and hear
   an example of each mood first.
-- **Checks its own work.** Every line is transcribed and compared with the script. Unclear lines
-  are recorded again and the best take stays.
+- **Handles mixed languages.** Urdu, Hindi and English can share one sentence.
+- **Checks its own work.** Every line is transcribed and compared with the script by sound. Unclear
+  lines are recorded again and the best take stays.
 - **Finishes the audio.** Sound effects are found from their descriptions, placed, lowered under the
   speech, and mastered to -14 LUFS.
 - **Uses no musical instruments.** The background is your own cloned voice, humming.
-- **Stays local.** After the first download, voices and scripts never leave your computer.
+- **Stays local.** Your recordings and scripts are never uploaded.
 
-## Start
+## Get started
 
-You need Windows 10 or 11, about 15 GB of free space, and preferably an NVIDIA graphics card with
-4 GB of memory. It runs without one, but slowly.
+| | |
+|---|---|
+| **System** | Windows 10 or 11 |
+| **Disk** | About 15 GB of free space |
+| **Graphics** | NVIDIA with 4 GB of memory recommended. It runs without one, but slowly |
 
-1. Download or clone this repository.
+1. [Download the ZIP](https://github.com/devnadeemashraf/raavi/archive/refs/heads/main.zip) and unpack it, or clone the repository:
+
+   ```powershell
+   git clone https://github.com/devnadeemashraf/raavi.git
+   ```
+
 2. Double-click `start.bat`.
 
 The first start installs [uv](https://docs.astral.sh/uv/) and [Node.js](https://nodejs.org) if they
@@ -98,4 +123,7 @@ not covered by the MIT License. The website's fonts, Mukta and Noto Nastaliq Urd
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md).
+Bug reports and pull requests are welcome. [CONTRIBUTING.md](CONTRIBUTING.md) has the setup and the
+checks, and [SECURITY.md](SECURITY.md) explains how to report a vulnerability.
+
+If Raavi tells your story well, a star helps others find it.
