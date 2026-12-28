@@ -46,7 +46,7 @@ for (const line of lines) {
     broken.append(letters);
     broken.ariaHidden = 'true';
     for (const letter of word.textContent.replace(/[،۔,।]/g, '')) {
-      letters.append(scatter(make('b', '', letter), 0.03, 0.2, 20));
+      letters.append(scatter(make('b', '', letter), 0.03, 0.2, word.lang === 'en' ? 20 : 11));
     }
     word.replaceChildren(whole, broken);
   }
@@ -70,10 +70,19 @@ function drawPen(value) {
 
 /** Loose letters are wider than the joined word, so shrink them until they fit its place. */
 function fitLetters() {
+  const pencil = document.createElement('canvas').getContext('2d');
   for (const word of $$('.line:not([hidden]) > span')) {
     const letters = $('.broken > span', word);
+    const { fontFamily, fontWeight } = getComputedStyle(letters);
+    pencil.font = `${fontWeight} 100px ${fontFamily}`;
+    for (const letter of letters.children) {
+      // Nastaliq ink reaches past the space a letter claims, so claim that too.
+      const ink = pencil.measureText(letter.textContent);
+      letter.style.marginLeft = `${Math.max(0, ink.actualBoundingBoxLeft) / 100}em`;
+      letter.style.marginRight = `${Math.max(0, ink.actualBoundingBoxRight - ink.width) / 100}em`;
+    }
     letters.style.setProperty('--fit', 1);
-    letters.style.setProperty('--fit', clamp((word.offsetWidth / letters.offsetWidth) * 0.98, 0.3, 0.7).toFixed(3));
+    letters.style.setProperty('--fit', clamp((word.offsetWidth / letters.offsetWidth) * 0.98, 0.26, 0.7).toFixed(3));
   }
 }
 

@@ -1,0 +1,337 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-28T22:51:16.653Z",
+  "title": "Design System: Raavi",
+  "extensions": {
+    "colorMeta": {
+      "clay": {
+        "role": "neutral",
+        "displayName": "Board Clay",
+        "canonical": "#cdd6b0",
+        "tonalRamp": [
+          "oklch(15% 0.020 118)",
+          "oklch(27% 0.037 118)",
+          "oklch(38% 0.052 118)",
+          "oklch(50% 0.052 118)",
+          "oklch(61% 0.052 118)",
+          "oklch(73% 0.047 118)",
+          "oklch(84% 0.028 118)",
+          "oklch(95% 0.009 118)"
+        ]
+      },
+      "clay-light": {
+        "role": "neutral",
+        "displayName": "Washed Clay",
+        "canonical": "#e6ebcf",
+        "tonalRamp": [
+          "oklch(15% 0.015 115)",
+          "oklch(27% 0.027 115)",
+          "oklch(38% 0.037 115)",
+          "oklch(50% 0.037 115)",
+          "oklch(61% 0.037 115)",
+          "oklch(73% 0.034 115)",
+          "oklch(84% 0.020 115)",
+          "oklch(95% 0.006 115)"
+        ]
+      },
+      "clay-deep": {
+        "role": "neutral",
+        "displayName": "Damp Clay",
+        "canonical": "#b6c193",
+        "tonalRamp": [
+          "oklch(15% 0.025 119)",
+          "oklch(27% 0.045 119)",
+          "oklch(38% 0.064 119)",
+          "oklch(50% 0.064 119)",
+          "oklch(61% 0.064 119)",
+          "oklch(73% 0.057 119)",
+          "oklch(84% 0.034 119)",
+          "oklch(95% 0.011 119)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Reed-Pen Indigo",
+        "canonical": "#1d1b38",
+        "tonalRamp": [
+          "oklch(15% 0.021 285)",
+          "oklch(27% 0.039 285)",
+          "oklch(38% 0.054 285)",
+          "oklch(50% 0.054 285)",
+          "oklch(61% 0.054 285)",
+          "oklch(73% 0.049 285)",
+          "oklch(84% 0.029 285)",
+          "oklch(95% 0.009 285)"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Thinned Ink",
+        "canonical": "#423f5c",
+        "tonalRamp": [
+          "oklch(15% 0.019 289)",
+          "oklch(27% 0.035 289)",
+          "oklch(38% 0.049 289)",
+          "oklch(50% 0.049 289)",
+          "oklch(61% 0.049 289)",
+          "oklch(73% 0.044 289)",
+          "oklch(84% 0.026 289)",
+          "oklch(95% 0.008 289)"
+        ]
+      },
+      "vermilion": {
+        "role": "primary",
+        "displayName": "Measuring Vermilion",
+        "canonical": "#c22f2f",
+        "tonalRamp": [
+          "oklch(15% 0.073 26)",
+          "oklch(27% 0.131 26)",
+          "oklch(38% 0.184 26)",
+          "oklch(50% 0.184 26)",
+          "oklch(61% 0.184 26)",
+          "oklch(73% 0.166 26)",
+          "oklch(84% 0.098 26)",
+          "oklch(95% 0.031 26)"
+        ]
+      },
+      "vermilion-bright": {
+        "role": "primary",
+        "displayName": "Lit Vermilion",
+        "canonical": "#ff7a63",
+        "tonalRamp": [
+          "oklch(15% 0.066 31)",
+          "oklch(27% 0.119 31)",
+          "oklch(38% 0.167 31)",
+          "oklch(50% 0.167 31)",
+          "oklch(61% 0.167 31)",
+          "oklch(73% 0.150 31)",
+          "oklch(84% 0.089 31)",
+          "oklch(95% 0.028 31)"
+        ]
+      },
+      "on-vermilion": {
+        "role": "neutral",
+        "displayName": "White on Vermilion",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(27% 0.000 0)",
+          "oklch(38% 0.000 0)",
+          "oklch(50% 0.000 0)",
+          "oklch(61% 0.000 0)",
+          "oklch(73% 0.000 0)",
+          "oklch(84% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      },
+      "soft-on-ink": {
+        "role": "neutral",
+        "displayName": "Soft Text on Indigo",
+        "canonical": "#b9bdb4",
+        "tonalRamp": [
+          "oklch(15% 0.005 126)",
+          "oklch(27% 0.009 126)",
+          "oklch(38% 0.013 126)",
+          "oklch(50% 0.013 126)",
+          "oklch(61% 0.013 126)",
+          "oklch(73% 0.012 126)",
+          "oklch(84% 0.007 126)",
+          "oklch(95% 0.002 126)"
+        ]
+      },
+      "soft-on-vermilion": {
+        "role": "neutral",
+        "displayName": "Soft Text on Vermilion",
+        "canonical": "#ffe9e2",
+        "tonalRamp": [
+          "oklch(15% 0.010 38)",
+          "oklch(27% 0.018 38)",
+          "oklch(38% 0.026 38)",
+          "oklch(50% 0.026 38)",
+          "oklch(61% 0.026 38)",
+          "oklch(73% 0.023 38)",
+          "oklch(84% 0.014 38)",
+          "oklch(95% 0.004 38)"
+        ]
+      },
+      "unmended": {
+        "role": "neutral",
+        "displayName": "Unmended Grey",
+        "canonical": "#62635a",
+        "tonalRamp": [
+          "oklch(15% 0.006 112)",
+          "oklch(27% 0.010 112)",
+          "oklch(38% 0.014 112)",
+          "oklch(50% 0.014 112)",
+          "oklch(61% 0.014 112)",
+          "oklch(73% 0.013 112)",
+          "oklch(84% 0.007 112)",
+          "oklch(95% 0.002 112)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Urdu lines used as the picture."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Setup steps."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Prose."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Actions."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "out",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Shared easing for dots, wipes and lines."
+      },
+      {
+        "name": "dots-land",
+        "value": "transform .7s cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Dots fall and turn into place once, staggered, when first seen."
+      },
+      {
+        "name": "write",
+        "value": ".7s cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Changed story text is wiped in from the right."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "narrow",
+        "value": "860px"
+      },
+      {
+        "name": "phone",
+        "value": "420px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one main action, on clay.",
+      "html": "<a class=\"ds-go\" href=\"#\"><i></i>Give it your voice</a>",
+      "css": ".ds-go { display: inline-flex; align-items: center; gap: .9rem; min-height: 3.5rem; padding: .5rem 1.5rem; background: var(--red); color: #fff; font: 800 1.3rem/1.55 Mukta, sans-serif; text-decoration: none; border-radius: 6px; transition: background .25s, transform .3s cubic-bezier(.16, 1, .3, 1); } .ds-go i { width: .72em; height: .72em; background: currentColor; transform: rotate(45deg); transition: transform .6s cubic-bezier(.16, 1, .3, 1); } .ds-go:hover { background: var(--ink); color: #fff; } .ds-go:hover i { transform: rotate(225deg) scale(1.25); } .ds-go:active { transform: scale(.97); } .ds-go:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }"
+    },
+    {
+      "name": "Primary Button on Vermilion",
+      "kind": "button",
+      "refersTo": "button-primary-on-vermilion",
+      "description": "The main action inside the vermilion field.",
+      "html": "<div class=\"ds-field\"><a class=\"ds-go-red\" href=\"#\"><i></i>Download the ZIP</a></div>",
+      "css": ".ds-field { background: var(--red); padding: 1.5rem; } .ds-go-red { display: inline-flex; align-items: center; gap: .9rem; min-height: 3.5rem; padding: .5rem 1.5rem; background: var(--ink); color: var(--clay-light); font: 800 1.3rem/1.55 Mukta, sans-serif; text-decoration: none; border-radius: 6px; transition: background .25s, transform .3s cubic-bezier(.16, 1, .3, 1); } .ds-go-red i { width: .72em; height: .72em; background: currentColor; transform: rotate(45deg); transition: transform .6s cubic-bezier(.16, 1, .3, 1); } .ds-go-red:hover { background: var(--clay-light); color: var(--ink); } .ds-go-red:hover i { transform: rotate(225deg) scale(1.25); } .ds-go-red:active { transform: scale(.97); } .ds-go-red:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }"
+    },
+    {
+      "name": "Play Button",
+      "kind": "button",
+      "refersTo": "button-play",
+      "description": "Starts and pauses a recording.",
+      "html": "<button class=\"ds-hear\" type=\"button\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M7 4.5v15l12.5-7.5z\"/></svg><span>Hear it told</span></button>",
+      "css": ".ds-hear { display: inline-flex; align-items: center; gap: .6rem; min-height: 3rem; padding: .3rem 1.2rem; border: 0; border-radius: 6px; background: var(--ink); color: var(--clay-light); font: 800 1.19rem/1.55 Mukta, sans-serif; cursor: pointer; transition: background .25s; } .ds-hear svg { width: 1.2em; height: 1.2em; fill: currentColor; } .ds-hear:hover { background: var(--red); color: #fff; } .ds-hear:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }"
+    },
+    {
+      "name": "Star Button",
+      "kind": "button",
+      "refersTo": "button-star",
+      "description": "The second action, outlined.",
+      "html": "<a class=\"ds-star\" href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.2 1.2-6.5L2.5 9.5l6.6-.9z\"/></svg>Star on GitHub</a>",
+      "css": ".ds-star { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.75rem; padding: .3rem 1rem; border: 2px solid currentColor; border-radius: 6px; color: var(--ink); font: 800 1.19rem/1.55 Mukta, sans-serif; text-decoration: none; white-space: nowrap; transition: background .25s, color .25s; } .ds-star svg { width: 1.2em; height: 1.2em; fill: currentColor; transition: transform .6s cubic-bezier(.16, 1, .3, 1), color .25s; } .ds-star:hover { background: var(--ink); color: var(--clay-light); } .ds-star:hover svg { transform: rotate(72deg) scale(1.2); color: var(--red-bright); } .ds-star:active { transform: scale(.97); } .ds-star:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }"
+    },
+    {
+      "name": "Page Link",
+      "kind": "nav",
+      "description": "Header link with a vermilion line that grows from the left.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\">Hear the moods</a><a href=\"#\">Play a story</a></nav>",
+      "css": ".ds-nav { display: flex; gap: 2rem; font: 500 1.19rem/1.55 Mukta, sans-serif; } .ds-nav a { color: var(--ink); text-decoration: none; background: linear-gradient(var(--red), var(--red)) 0 100% / 0 3px no-repeat; transition: background-size .45s cubic-bezier(.16, 1, .3, 1); } .ds-nav a:hover { background-size: 100% 3px; } .ds-nav a:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }"
+    },
+    {
+      "name": "Pen",
+      "kind": "input",
+      "description": "The slider that mends the line; a vermilion dot on a rail.",
+      "html": "<input class=\"ds-pen\" type=\"range\" min=\"0\" max=\"12\" step=\"0.05\" value=\"7\" dir=\"rtl\" aria-label=\"Mend the line\">",
+      "css": ".ds-pen { appearance: none; -webkit-appearance: none; display: block; width: 100%; height: 3rem; background: none; cursor: grab; } .ds-pen::-webkit-slider-runnable-track { height: 3px; } .ds-pen::-webkit-slider-thumb { -webkit-appearance: none; width: 1.7rem; height: 1.7rem; margin-top: calc(-.85rem + 1px); background: var(--red); border: 3px solid var(--clay-light); border-radius: 3px; transform: rotate(45deg); transition: transform .4s cubic-bezier(.16, 1, .3, 1); } .ds-pen:hover::-webkit-slider-thumb { transform: rotate(135deg) scale(1.2); } .ds-pen::-moz-range-thumb { width: 1.4rem; height: 1.4rem; background: var(--red); border: 3px solid var(--clay-light); border-radius: 3px; transform: rotate(45deg); } .ds-pen:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }"
+    },
+    {
+      "name": "Speech Row",
+      "kind": "custom",
+      "description": "One recording as dots sized by loudness, on indigo.",
+      "html": "<div class=\"ds-ink\"><button class=\"ds-row\" type=\"button\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M7 4.5v15l12.5-7.5z\"/></svg><b>Suspense</b><span class=\"ds-beat\"><i class=\"ds-hit\" style=\"--s:0.3\"></i><i class=\"ds-hit\" style=\"--s:0.6\"></i><i class=\"ds-hit\" style=\"--s:0.9\"></i><i class=\"ds-hit\" style=\"--s:0.7\"></i><i class=\"ds-hit\" style=\"--s:0.4\"></i><i style=\"--s:0.8\"></i><i style=\"--s:1\"></i><i style=\"--s:0.6\"></i><i style=\"--s:0.3\"></i><i style=\"--s:0.5\"></i><i style=\"--s:0.8\"></i><i style=\"--s:0.4\"></i></span></button></div>",
+      "css": ".ds-ink { background: var(--ink); padding: 1.5rem; } .ds-row { width: 100%; display: grid; grid-template-columns: 2.4rem auto 1fr; align-items: center; gap: 1rem; padding: .55rem 0; border: solid #45436a; border-width: 1px 0; background: none; color: var(--clay-light); font: 500 1.19rem/1.55 Mukta, sans-serif; text-align: left; cursor: pointer; } .ds-row svg { width: 1.2em; height: 1.2em; fill: currentColor; } .ds-row b { font-weight: 800; font-size: 1.6rem; transition: transform .5s cubic-bezier(.16, 1, .3, 1), color .25s; } .ds-row:hover b { transform: translateX(.35rem); color: var(--red-bright); } .ds-beat { display: flex; align-items: center; justify-content: space-between; height: 2.6rem; } .ds-beat i { width: 14px; height: 14px; background: var(--clay); transform: rotate(45deg) scale(var(--s)); transition: transform .7s cubic-bezier(.16, 1, .3, 1); } .ds-beat .ds-hit { background: var(--red-bright); } .ds-row:hover .ds-beat i { transform: rotate(135deg) scale(var(--s)); } .ds-row:focus-visible { outline: 3px solid var(--clay-light); outline-offset: 4px; }"
+    },
+    {
+      "name": "Question",
+      "kind": "custom",
+      "description": "A ruled row whose dot turns and fills when open.",
+      "html": "<details class=\"ds-ask\"><summary>Do I need a graphics card?</summary><p>Recommended. Raavi works without one, but slowly.</p></details>",
+      "css": ".ds-ask { border: solid var(--clay-deep); border-width: 2px 0; color: var(--ink); font: 500 1.19rem/1.55 Mukta, sans-serif; } .ds-ask summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .9rem 0; font-weight: 800; font-size: 1.4rem; line-height: 1.25; } .ds-ask summary::-webkit-details-marker { display: none; } .ds-ask summary::after { content: \"\"; width: .8rem; height: .8rem; flex: none; margin-right: .3rem; border: 3px solid var(--ink); transform: rotate(45deg); transition: background .25s, border-color .25s, transform .5s cubic-bezier(.16, 1, .3, 1); } .ds-ask summary:hover::after { transform: rotate(135deg); } .ds-ask[open] summary::after { background: var(--red); border-color: var(--red); transform: rotate(225deg); } .ds-ask p { margin: 0; padding: 0 2rem 1.3rem 0; } .ds-ask summary:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Practice Board",
+    "overview": "Calligraphers measure each letter in rhombic dots. Raavi measures each spoken word the same way. The site is a clay-washed practice board: indigo ink, one vermilion, very large Nastaliq, and a dot that always stands for something, usually a moment of real speech.\n\nThe pages are flat and open. Whole fields of colour separate the parts, not cards. Motion has two gestures: dots land and turn, and ink is wiped in from the right.\n\nThis file covers the public website in `docs/`. The app in `frontend/` uses stock Mantine with a teal accent and is not covered.",
+    "keyCharacteristics": [
+      "Real Urdu, Hindi and English text is the main image.",
+      "The rhombic dot is the only ornament, and also the control, the marker and the chart.",
+      "Full-width fields of clay, indigo and vermilion.",
+      "No shadows and no gradients as decoration."
+    ],
+    "rules": [
+      {
+        "name": "The Field Rule",
+        "body": "Each section sets its ground, text, soft text and dot colour together. Never carry one field's soft text or dot onto another.",
+        "section": "colors"
+      },
+      {
+        "name": "The Red Means Reached Rule",
+        "body": "In anything that plays or fills, vermilion marks what has been spoken, mended or switched on. What is still to come stays grey, ink or clay.",
+        "section": "colors"
+      },
+      {
+        "name": "The Room For Nastaliq Rule",
+        "body": "Urdu text gets a line-height of at least 1.9. Its strokes fall far below the line and are cut off by Latin spacing.",
+        "section": "typography"
+      },
+      {
+        "name": "The Mixed Line Rule",
+        "body": "Mark every word's language. English inside a large Urdu line is Mukta 800 at about 0.8em, so both scripts look the same size.",
+        "section": "typography"
+      },
+      {
+        "name": "The Dot Counts Rule",
+        "body": "A dot carries meaning: a length of speech, a level, a state, a position or an action. The field edge and the closing row are the only purely ornamental uses.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do let real text in its own script be the picture.",
+      "Do tie dots to real timing or loudness data where they show speech.",
+      "Do change ground, text, soft text and dot colour together on a new field.",
+      "Do turn dots in quarter or half turns, so they always come to rest as a rhombus.",
+      "Do show the words of every recording on the page, and start sound only when asked."
+    ],
+    "donts": [
+      "Don't set Nastaliq with Latin line-height.",
+      "Don't put a vermilion button on the vermilion field, or Measuring Vermilion on indigo.",
+      "Don't add shadows, or a second accent colour.",
+      "Don't use circles or rounded bars for markers, sliders or sound levels. Use the dot.",
+      "Don't use pictures of musical instruments or notes. Raavi has none in its sound."
+    ]
+  }
+}
