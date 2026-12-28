@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raavi: free voice cloning in Urdu, Hindi and English</title>
+<meta name="description" content="Clone your voice and turn a script into narration in Urdu, Hindi and English, even in one sentence. Free, open source, and on your own computer.">
+<link rel="canonical" href="https://devnadeemashraf.github.io/raavi/">
+<meta name="theme-color" content="#cdd6b0">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Raavi">
+<meta property="og:title" content="Machines spell it out. You tell the story.">
+<meta property="og:description" content="Raavi narrates your Urdu, Hindi and English scripts in your own cloned voice. Free and open source. Hear it before you install it.">
+<meta property="og:url" content="https://devnadeemashraf.github.io/raavi/">
+<meta property="og:image" content="https://devnadeemashraf.github.io/raavi/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="An Urdu sentence, half scattered into letters and half joined, above the words: Machines spell it out. You tell the story.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/nastaliq.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/mukta-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"SoftwareApplication","name":"Raavi","alternateName":"راوی","applicationCategory":"MultimediaApplication","operatingSystem":"Windows 10, Windows 11","description":"Clones your voice and turns a script into finished narration in Urdu, Hindi and English, on your own computer.","url":"https://devnadeemashraf.github.io/raavi/","downloadUrl":"https://github.com/devnadeemashraf/raavi/archive/refs/heads/main.zip","image":"https://devnadeemashraf.github.io/raavi/social.png","softwareRequirements":"15 GB of free space. An NVIDIA graphics card with 4 GB of memory is recommended.","inLanguage":["ur","hi","en"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Nadeem Ashraf","url":"https://github.com/devnadeemashraf"}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Can I use Raavi for paid work?","acceptedAnswer":{"@type":"Answer","text":"Not with the voice model it ships with. Raavi's own code is free for any use under the MIT licence, but the OmniVoice model that makes the speech allows non-commercial use only."}},
+{"@type":"Question","name":"Does my voice leave my computer?","acceptedAnswer":{"@type":"Answer","text":"No. Raavi downloads its models and sound effects from the internet. Your recordings and scripts are never uploaded."}},
+{"@type":"Question","name":"Do I need a graphics card?","acceptedAnswer":{"@type":"Answer","text":"An NVIDIA card with 4 GB of memory is recommended. Raavi works without one, but slowly."}},
+{"@type":"Question","name":"Does it run on a Mac or a phone?","acceptedAnswer":{"@type":"Answer","text":"Not today. Raavi is made for Windows 10 and 11."}},
+{"@type":"Question","name":"Whose voice may I clone?","acceptedAnswer":{"@type":"Answer","text":"Your own, or that of somebody who agreed to it."}}]}
+]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+
+<svg hidden>
+  <symbol id="play" viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path d="M6 4.5h4.2v15H6zm7.8 0H18v15h-4.2z"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.2 1.2-6.5L2.5 9.5l6.6-.9z"/></symbol>
+</svg>
+
+<header class="bar">
+  <a class="name" href="#main" aria-label="Raavi, back to the top"><span lang="ur" dir="rtl">راوی</span> Raavi</a>
+  <nav aria-label="Page">
+    <a href="#moods">Hear the moods</a>
+    <a href="#episode">Play a story</a>
+    <a href="#setup">Set it up</a>
+  </nav>
+  <a class="star" href="https://github.com/devnadeemashraf/raavi"><svg aria-hidden="true"><use href="#star"/></svg>Star on GitHub<span class="count" hidden></span></a>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="claim">
+    <div class="board" id="board">
+      <p class="line" id="line-ur" lang="ur" dir="rtl"><span>کل</span> <span>رات</span> <span lang="en" dir="ltr">light</span> <span>چلی</span> <span>گئی،</span> <span>تو</span> <span>نانی</span> <span>نے</span> <span>چاندنی</span> <span>میں</span> <span lang="en" dir="ltr">story</span> <span>سنائی۔</span></p>
+      <p class="line" id="line-hi" lang="hi" hidden><span>कल</span> <span>रात</span> <span lang="en">light</span> <span>चली</span> <span>गई,</span> <span>तो</span> <span>नानी</span> <span>ने</span> <span>चाँदनी</span> <span>में</span> <span lang="en">story</span> <span>सुनाई।</span></p>
+    </div>
+    <div class="tools">
+      <button class="hear" id="hear" type="button"><svg aria-hidden="true"><use href="#play"/></svg><span>Hear it told</span></button>
+      <label class="rail" id="rail"><span class="hidden">Mend the line, word by word</span>
+        <input id="pen" type="range" min="0" max="12" step="0.05" value="12" dir="rtl" aria-valuetext="12 of 12 words mended">
+        <span class="tip" id="tip" aria-hidden="true">Drag the dot to mend the line</span>
+      </label>
+      <div class="scripts" role="group" aria-label="Script of the line">
+        <button type="button" data-line="ur" aria-pressed="true" lang="ur">اردو</button>
+        <button type="button" data-line="hi" aria-pressed="false" lang="hi">हिन्दी</button>
+      </div>
+    </div>
+    <p class="gloss">“Last night the light went out, so Nani told us a story by moonlight.”</p>
+    <div class="claim">
+      <div>
+        <h1 id="claim">Machines spell it out.<br>You tell the story.</h1>
+        <p class="acts"><a class="go" href="#setup"><i></i>Give it your voice</a> <a class="quiet" href="#episode">Hear a whole story</a></p>
+      </div>
+      <p>Raavi clones your voice and narrates your script with it, in Urdu, Hindi and English, even in one sentence. Free, on your own computer.</p>
+    </div>
+  </section>
+
+  <section class="moods ink" id="moods" aria-labelledby="moods-title">
+    <div class="intro">
+      <h2 id="moods-title">One line, eight ways to say it</h2>
+      <p>You read a single sentence in up to eight moods. Raavi then gives every line of your script the mood it asks for. Press a row: each dot is a moment of real speech.</p>
+    </div>
+    <p class="said" id="said" lang="ur" dir="rtl"></p>
+    <p class="note">The voice here is AI-generated from a made-up narrator. Your copy speaks in yours.</p>
+    <ol id="mood-list"></ol>
+  </section>
+
+  <section class="episode" id="episode" aria-labelledby="episode-title">
+    <div class="intro">
+      <h2 id="episode-title">A script goes in, an episode comes out</h2>
+      <p>This story was made in one go from <a href="https://github.com/devnadeemashraf/raavi/blob/main/examples/episode.txt">a plain text file</a>. Take it apart: mute the voice, the effects or the hum while it plays.</p>
+    </div>
+    <div class="stage">
+      <pre class="sheet" aria-label="What the script says for this line"><code id="sheet"></code></pre>
+      <div class="spoken">
+        <p id="spoken" lang="ur" dir="rtl"></p>
+        <p id="meaning"></p>
+      </div>
+    </div>
+    <div class="desk">
+      <button class="hear" id="tell" type="button"><svg aria-hidden="true"><use href="#play"/></svg><span>Play the story</span></button>
+      <output id="clock">0:00 / 0:41</output>
+      <div class="tracks" id="tracks">
+        <input id="seek" type="range" min="0" max="41.45" step="0.1" value="0" aria-label="Position in the story">
+      </div>
+    </div>
+  </section>
+
+  <section class="check" aria-labelledby="check-title">
+    <div class="intro">
+      <h2 id="check-title">It listens before you do</h2>
+      <p>Raavi writes down what it hears in its own recording and compares it with your script, by sound and not by spelling. If a word came out wrong, it records the line again and keeps the best of up to six takes.</p>
+    </div>
+    <table>
+      <caption class="hidden">Real words from the recordings on this page</caption>
+      <thead><tr><th scope="col">Your script</th><th scope="col">What it heard</th><th scope="col">Verdict</th></tr></thead>
+      <tbody>
+        <tr><td lang="ur" dir="rtl">عقلمندوں</td><td lang="ur" dir="rtl">اقل مندوں</td><td>Same sound. Keep it.</td></tr>
+        <tr><td lang="en">light</td><td lang="ur" dir="rtl">لائٹ</td><td>Same word, other script. Keep it.</td></tr>
+        <tr><td lang="en">story</td><td lang="ur" dir="rtl">سٹوری</td><td>Same word, other script. Keep it.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="setup red" id="setup" aria-labelledby="setup-title">
+    <div class="intro">
+      <h2 id="setup-title">Three steps to your own narrator</h2>
+      <p>No account and no payment. Tick each step as you go.</p>
+    </div>
+    <div class="how">
+    <ol class="steps">
+      <li>
+        <button type="button" class="tick" aria-pressed="false" aria-label="Step 1 done"><i></i></button>
+        <div><h3>Download Raavi</h3>
+          <p>Get the ZIP file and unpack it anywhere with 15 GB of free space.</p>
+          <p class="acts"><a class="go" href="https://github.com/devnadeemashraf/raavi/archive/refs/heads/main.zip"><i></i>Download the ZIP</a></p>
+          <p class="clone">Or with Git: <span><code id="clone">git clone https://github.com/devnadeemashraf/raavi.git</code><button type="button" id="copy">Copy</button></span></p></div>
+      </li>
+      <li>
+        <button type="button" class="tick" aria-pressed="false" aria-label="Step 2 done"><i></i></button>
+        <div><h3>Double-click <code>start.bat</code></h3>
+          <p>It installs what is missing, downloads about 6 GB of voice models, and opens Raavi in your browser. The download happens only once. Windows may ask whether to run the file.</p></div>
+      </li>
+      <li>
+        <button type="button" class="tick" aria-pressed="false" aria-label="Step 3 done"><i></i></button>
+        <div><h3>Read one sentence aloud</h3>
+          <p>Press <b>Add voice</b>, hear the example, and read the same line. Raavi checks that you read it right. Then paste a script and press <b>Produce episode</b>.</p></div>
+      </li>
+    </ol>
+    <dl class="needs">
+      <div><dt>Computer</dt><dd>Windows 10 or 11</dd></div>
+      <div><dt>Graphics</dt><dd>NVIDIA with 4 GB recommended. Slow without one</dd></div>
+      <div><dt>Use</dt><dd>Personal and other non-commercial work, because of the <a href="https://huggingface.co/k2-fsa/OmniVoice">voice model’s licence</a></dd></div>
+    </dl>
+    </div>
+    <p class="done" id="done" role="status"></p>
+  </section>
+
+  <section class="faq" aria-labelledby="faq-title">
+    <h2 id="faq-title">Before you give it your voice</h2>
+    <div>
+      <details><summary>Can I use it for paid work?</summary><p>Not with the voice model it ships with. Raavi’s own code is free for any use under the MIT licence, but OmniVoice, the model that makes the speech, allows non-commercial use only.</p></details>
+      <details><summary>Does my voice leave my computer?</summary><p>No. Raavi downloads its models and sound effects from the internet. Your recordings and scripts are never uploaded.</p></details>
+      <details><summary>Do I need a graphics card?</summary><p>An NVIDIA card with 4 GB of memory is recommended. Raavi works without one, but slowly.</p></details>
+      <details><summary>Does it run on a Mac or a phone?</summary><p>Not today. Raavi is made for Windows 10 and 11.</p></details>
+      <details><summary>Whose voice may I clone?</summary><p>Your own, or that of somebody who agreed to it. If they live far away, send them <a href="https://github.com/devnadeemashraf/raavi/blob/main/examples/moods/guide_urdu.mp3">this Urdu recording guide</a>, and upload what they send back.</p></details>
+    </div>
+  </section>
+
+  <section class="close" aria-labelledby="close-title">
+    <p class="giant" lang="ur" dir="rtl" aria-hidden="true">راوی</p>
+    <div class="giant-dots" aria-hidden="true"></div>
+    <div class="claim">
+      <div>
+        <h2 id="close-title">Raavi means narrator.<br>The next one is you.</h2>
+        <p class="acts"><a class="go" href="#setup"><i></i>Give it your voice</a>
+        <a class="star" href="https://github.com/devnadeemashraf/raavi"><svg aria-hidden="true"><use href="#star"/></svg>Star on GitHub<span class="count" hidden></span></a></p>
+      </div>
+      <p>Your next script is one sentence away from being told in your voice.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Open source under the MIT licence, by <a href="https://github.com/devnadeemashraf">Nadeem Ashraf</a>. Built on <a href="https://huggingface.co/k2-fsa/OmniVoice">OmniVoice</a> and other open models, and not affiliated with them.</p>
+  <p>The voices on this page are synthetic, made from <a href="https://huggingface.co/datasets/ai4bharat/Rasa">Rasa</a> by AI4Bharat and <a href="https://huggingface.co/datasets/google/fleurs">FLEURS</a> by Google (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</p>
+</footer>
+<script src="app.js" defer></script>
+</body>
+</html>

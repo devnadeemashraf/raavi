@@ -3,7 +3,7 @@
 Turns a script into a finished narration in your own cloned voice, on your own computer. Built for
 Urdu, Hindi, and the English words mixed into them.
 
-*Raavi* (راوی) is Urdu for *narrator*.
+*Raavi* (راوی) is Urdu for *narrator*. **[Hear it](https://devnadeemashraf.github.io/raavi/)** before you install it.
 
 ![An episode in Raavi: every line can be played, changed and recorded again](docs/screenshot.jpg)
 
@@ -89,11 +89,12 @@ The code is under the [MIT License](LICENSE). What it downloads has its own term
 | [FSD50K](https://huggingface.co/datasets/Fhrozen/FSD50k) sound effects | Only its CC0 clips are used |
 | [Pedalboard](https://github.com/spotify/pedalboard) audio library | GPL-3.0, which applies if you redistribute the app bundled with it |
 
-The recordings in `examples/moods/` are synthetic. OmniVoice made them from clips of
+The recordings in `examples/moods/` and `docs/audio/` are synthetic. OmniVoice made them from clips of
 [Rasa](https://huggingface.co/datasets/ai4bharat/Rasa) by AI4Bharat and
 [FLEURS](https://huggingface.co/datasets/google/fleurs) by Google, both under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). They are for non-commercial use and are
-not covered by the MIT License.
+not covered by the MIT License. The website's fonts, Mukta and Noto Nastaliq Urdu, are under the
+[SIL Open Font License](https://openfontlicense.org).
 
 ## Contributing
 

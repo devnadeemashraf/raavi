@@ -11,6 +11,7 @@ Run `start.bat` once, then `uv sync` for the developer tools.
 | Server | `uv run python -m backend.server` |
 | Interface with live reload | `npm run dev` in `frontend` |
 | Interface type-check and build | `npm run build` in `frontend` |
+| Website, plain files in `docs/` | `uv run python -m http.server 7880 -d docs` |
 
 - The tests need neither the models nor a graphics card.
 - `start.bat` removes the developer tools again. Run `uv sync` to get them back.
